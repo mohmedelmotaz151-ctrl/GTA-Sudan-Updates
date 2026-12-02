@@ -1,0 +1,9 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://github.com/mohmedelmotaz151-ctrl/GTA-Sudan-Updates/releases/latest/download/GTA-Sudan.apk",
+  "releaseNotes": [
+    "إعداد نظام التحديثات التلقائية للعبة GTA Sudan."
+  ],
+  "forceUpdate": false
+}
